@@ -37,3 +37,11 @@ Use this checklist before every commit to keep DriveMaster production-ready.
 ---
 
 If any item is not satisfied, create a follow-up task before merging.
+
+## Outcome evidence (PRs)
+
+- UI changes: before and after screenshots in the PR.
+- Motion, animation or timing changes: a short video or GIF in the PR.
+- Performance changes: real before/after numbers measured on a running app, not estimates.
+- Prefer checking real behaviour (running app, real APIs, integration tests) over unit tests on mocked data.
+- PR title, body and 'Made with' line follow the 'Pull Requests and Commits' section of the agent instructions (AGENTS.md / CLAUDE.md).
